@@ -16,7 +16,8 @@ PAGES = ["Overview", "Imaging", "Clinical Data", "Results"]
 
 
 def save_record(result):
-        os.makedirs("database", exist_ok=True)
+    os.makedirs("database", exist_ok=True)
+
     if not os.path.exists(DB_PATH):
         with open(DB_PATH, "w") as file:
             json.dump([], file)
