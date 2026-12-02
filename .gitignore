@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+
+venv/
+.venv/
+env/
+
+.streamlit/secrets.toml
+
+chest_xray/
+dataset/
+archive (2).zip
+docs_download.zip
+
+database/patient_history.json
+
+*.log
+
+# Local-only research and experimentation assets
+research/
+test_*.py
+train_*.py
+evaluate_xray.py
