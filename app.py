@@ -6,7 +6,7 @@ import uuid
 import streamlit as st
 from PIL import Image
 
-from Agents.case_orchestrator import HealthcareOrchestrator
+from agents.case_orchestrator import HealthcareOrchestrator
 from healthcare_types import ClinicalFeatures, PatientCase
 
 
